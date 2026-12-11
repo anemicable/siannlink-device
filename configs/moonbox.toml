@@ -1,0 +1,9 @@
+# Home Mini-Cloud profile — runs local inference on moonbox (accessible via LAN/Tailscale).
+bind_addr = "0.0.0.0:8080"
+mode = "local"
+
+[local]
+# Paths/endpoints for local C/C++ engines (Phase 2)
+whisper_model = "models/ggml-medium.bin"
+llm_endpoint = "http://127.0.0.1:8081"
+piper_voice = "models/my-voice.onnx"

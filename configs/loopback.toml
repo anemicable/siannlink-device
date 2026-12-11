@@ -1,0 +1,3 @@
+# Zero-AI echo profile for testing Node <-> Hub audio transport and latency.
+bind_addr = "127.0.0.1:8080"
+mode = "loopback"

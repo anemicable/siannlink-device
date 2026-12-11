@@ -1,0 +1,9 @@
+# Cloud Mode profile — offloads heavy STT/LLM/Voice-Cloned TTS to cloud APIs.
+bind_addr = "0.0.0.0:8080"
+mode = "cloud"
+
+[cloud]
+# Options planned: "gemini_live", "chained"
+provider = "gemini_live"
+api_key_env = "GEMINI_API_KEY"
+model = "gemini-live"
